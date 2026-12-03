@@ -1,6 +1,8 @@
 # Daybook
 
-Daybook is a modern way to keep a diary. Record everyday moments in an activity calendar, search past entries, and set one-time or recurring reminders. The desktop app works offline and keeps your data on your device. It opens with an editable example entry about catching up with an old friend.
+Daybook is an offline work journal for anyone who wants to keep track of what they do each day. Log what you finished, note blockers and follow-ups, and find past entries by date or search when preparing an update or review. Your notes stay on your device.
+
+Daybook is also a modern way to keep a diary. Use the same calendar for personal entries, with one-time or recurring reminders for anything you want to follow up on. The app opens with an editable example entry.
 
 ## Open Daybook
 
@@ -12,7 +14,7 @@ Daybook is a modern way to keep a diary. Record everyday moments in an activity 
 
 Windows builds are unsigned. macOS builds use ad-hoc signing and aren't notarized. Your operating system may warn you or block the downloaded package. If it does, use the source commands below. Linux AppImages require FUSE on most distributions. On supported builds, `./Daybook-<version>-linux-x86_64.AppImage --appimage-extract-and-run` is another way to start the app if FUSE is unavailable. Replace the placeholder with the package filename.
 
-## Keep a diary and manage reminders
+## Record your day and manage reminders
 
 - Choose a calendar date, write an activity, and optionally add a time and category. Use search to find an older entry.
 - Choose a local date and time for a one-time, daily, or weekly reminder. Daybook checks while open or minimized. Native banners depend on your notification settings. Closing the last window quits the app on Windows and Linux. On macOS, it stays running until you choose **Quit Daybook**.

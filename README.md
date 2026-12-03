@@ -50,6 +50,6 @@ npm run dist -- --mac --x64
 npm run dist -- --linux --x64
 ```
 
-The GitHub Actions workflow also supports manual runs from **Actions → Build Daybook Desktop → Run workflow**. For general macOS distribution, configure Developer ID Application signing and notarization before packaging. [Electron Builder signing documentation](https://www.electron.build/v26/docs/mac/)
+Desktop builds skip changes limited to the README and website files in `docs/`. To build all desktop installers on demand, choose **Actions → Build Daybook Desktop → Run workflow**. For general macOS distribution, configure Developer ID Application signing and notarization before packaging. [Electron Builder signing documentation](https://www.electron.build/v26/docs/mac/)
 
 The landing page source is in [docs/](docs/). GitHub Pages publishes the `/docs` folder from `main`.
